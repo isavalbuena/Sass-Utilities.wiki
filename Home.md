@@ -1,1 +1,3 @@
-Welcome to the Sass-Utilities wiki!
+## Welcome to the Sass Rules Helper wiki!
+
+
