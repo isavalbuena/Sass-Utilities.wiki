@@ -15,7 +15,7 @@ Ready for Copy and paste in your Scss project!
 
 The repetitions are increasing from 5 to 5 from 0 to 30.
 
-#### SCSS
+### SCSS
 
 ```scss
 @for $i from 0 through 30{
@@ -29,7 +29,7 @@ The repetitions are increasing from 5 to 5 from 0 to 30.
 }
 ```
 Example compiled code output:
-#### CSS
+### CSS
 ```css
 .p-0 {
   padding: 0 px !important;
