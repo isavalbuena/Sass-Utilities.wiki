@@ -28,8 +28,7 @@ The repetitions are increasing from 5 to 5 from 0 to 30.
     }
 }
 ```
-Example output:
-
+Example compiled code output:
 #### CSS
 ```css
 .p-0 {
