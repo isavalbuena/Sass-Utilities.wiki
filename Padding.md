@@ -11,7 +11,7 @@ Ready for Copy and paste in your Scss project!
 - [padding-horizontal](#ph)
 - [padding-vertical](#pv)
 ``
-## Padding <a name = "padding"></a>
+## PADDING <a name = "padding"></a>
 
 The repetitions are increasing from 5 to 5 from 0 to 30.
 
@@ -28,7 +28,6 @@ The repetitions are increasing from 5 to 5 from 0 to 30.
     }
 }
 ```
-Example compiled code output:
 #### CSS
 ```css
 .p-0 {
@@ -62,6 +61,7 @@ The repetitions are increasing from 5 to 5 from 0 to 30.
     }
 }
 ```
+
 #### CSS
 ```css
 .p-t-0 {
