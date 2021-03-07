@@ -3,13 +3,13 @@ Ready for Copy and paste in your Scss project!
 
 ## Table of Contents
 
-- [margin](#padding)
-- [margin-top](#pt)
-- [margin-bottom](#pb)
-- [margin-left](#pl)
-- [margin-right](#pr)
-- [margin-horizontal](#ph)
-- [margin-vertical](#pv)
+- [margin](#m-0)
+- [margin-top](#mt-0)
+- [margin-bottom](#mb-0)
+- [margin-left](#ml-0)
+- [margin-right](#mr-0)
+- [margin-horizontal](#mh-0)
+- [margin-vertical](#mv-0)
 ``
 ## Margin <a name = "margin"></a>
 
