@@ -10,7 +10,7 @@ Ready for Copy and paste in your Scss project!
 - [margin-right](#mr-0)
 - [margin-horizontal](#mh-0)
 - [margin-vertical](#mv-0)
-``
-## Margin <a name = "margin"></a>
+
+## Margin <a name="margin"></a>
 
 The repetitions are increasing from 5 to 5 from 0 to 30.
