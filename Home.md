@@ -3,10 +3,10 @@
 Here's a line for us to start with.
 
 ### Table of Contents
-* [Margin](../margin)
-* [Padding](../padding)
-* [Width](../width)
-* [Height](../height)
-* [Colors](../colors)
-* [Text](../height)
-* [Background](../height)
+* [Margin](../wiki/margin)
+* [Padding](../wiki/padding)
+* [Width](../wiki/width)
+* [Height](../wiki/height)
+* [Colors](../wiki/colors)
+* [Text](../wiki/text)
+* [Background](../wiki/background)
